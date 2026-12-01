@@ -18,7 +18,7 @@ The notebook downloads the datasets directly from Mendeley Data and extracts the
 
 The main comparison dataset contains 18,432 images representing the three bacterial species. *Staphylococcus aureus* was excluded from the main comparison because it was only represented on BHI medium.
 
-Dataset sources and additional information are provided in the notebook.
+Dataset sources and additional information are provided in the references/dataset_sources.md file and the project notebook.
 
 ## Methods and Workflow
 
