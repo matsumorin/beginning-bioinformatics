@@ -1,1 +1,4 @@
-
+Model,Testing Accuracy,Testing Accuracy (%)
+Image-only,0.934301,93.430060
+Medium-only,0.378319,37.831919
+Combined,0.940049,94.004929
