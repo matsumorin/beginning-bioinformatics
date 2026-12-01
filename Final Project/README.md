@@ -52,6 +52,9 @@ Confusion matrices and classification reports are included in the notebook.
 - `Final Project/MicrobeID_Complete_Working_Notebook_v3_(1) (1).ipynb` — Main notebook containing dataset preparation, preprocessing, model development, evaluation, and results.
 - `README.md` — Project overview and instructions.
 - `ai_usage.md` — Description of AI assistance used during the project.
+- `results/model_comparison.csv` — CSV file containing the testing accuracy results for all three models.
+- `results/model_results.md` — Summary of the model performance results.
+- `references/dataset_sources.md` — Information and sources for the datasets used in the project.
 
 ## How to Run the Notebook
 
